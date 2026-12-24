@@ -5,17 +5,23 @@
   "keywords": [],
   "main": "src/index.js",
   "dependencies": {
-    "react": "16.3.2",
-    "react-dom": "16.3.2",
-    "react-scripts": "1.1.4",
-    "recompose": "0.27.1",
+    "react": "^16.14.0",
+    "react-dom": "^16.14.0",
+    "recompose": "^0.30.0",
     "rxjs": "6.2.2"
   },
-  "devDependencies": {},
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.0",
+    "jsdom": "^27.4.0",
+    "vite": "^7.3.8",
+    "vitest": "^4.1.0"
+  },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test --env=jsdom",
-    "eject": "react-scripts eject"
+    "start": "vite",
+    "build": "vite build",
+    "test": "vitest run"
+  },
+  "overrides": {
+    "isomorphic-fetch": "3.0.0"
   }
 }
